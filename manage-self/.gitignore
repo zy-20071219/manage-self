@@ -1,0 +1,10 @@
+# 虚拟环境
+.venv/
+
+# 运行时生成的数据文件（项目专属）
+book.json
+person.json
+auth_data.json
+
+# IDE
+.idea/
